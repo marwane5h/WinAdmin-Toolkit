@@ -17,3 +17,6 @@ credentials.json
 
 # Test output
 TestResults/
+
+# Paid edition: never publish
+Pro/

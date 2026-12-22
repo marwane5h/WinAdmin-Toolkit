@@ -1,29 +1,29 @@
-﻿# WinAdmin Toolkit
+﻿# WinAdmin Toolkit (Lite)
 
-Windows Server Administration & Automation Toolkit.
+PowerShell tools for Windows Server and Active Directory administration.
 
-A collection of PowerShell tools designed to simplify
-Windows Server administration, Active Directory management,
-server monitoring, and reporting.
+## Tools
 
-## Project Status
+| Script | What it does |
+|---|---|
+| `Get-DiskSpaceReport.ps1` | Disk usage of local or remote computers, exported to CSV |
+| `Get-InactiveADUsers.ps1` | AD users inactive for X days or never logged on |
 
-Under development.
+## Requirements
 
-## Editions
+- Windows PowerShell 5.1
+- Active Directory module (for the AD report)
+- Permissions to query the target computers or domain
 
-- WinAdmin Lite: Free community edition.
-- WinAdmin Pro: Commercial edition.
+## Usage
 
-## Technologies
+```powershell
+.\Free\Get-DiskSpaceReport.ps1
+.\Free\Get-DiskSpaceReport.ps1 -ComputerName SERVER1, SERVER2
+.\Free\Get-InactiveADUsers.ps1 -Days 60
+```
 
-- PowerShell
-- Windows Server
-- Active Directory Domain Services
-- Git
+## Note
 
-## Security
-
-All scripts are designed with safety and transparency
-in mind. Administrative operations will include appropriate
-validation, logging, and confirmation mechanisms.
+`LastLogonDate` is replicated with a delay of up to about 14 days.
+Test in a lab before using in production.
