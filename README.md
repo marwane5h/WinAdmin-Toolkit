@@ -15,6 +15,15 @@ PowerShell tools for Windows Server and Active Directory administration.
 - Active Directory module (for the AD report)
 - Permissions to query the target computers or domain
 
+## Installation
+
+Download the ZIP (**Code > Download ZIP**) and extract it, then run in PowerShell from that folder:
+
+```powershell
+Get-ChildItem .\Free\*.ps1 | Unblock-File
+Set-ExecutionPolicy -Scope Process RemoteSigned
+```
+
 ## Usage
 
 ```powershell
