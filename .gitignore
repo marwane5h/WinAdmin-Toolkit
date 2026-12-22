@@ -1,0 +1,19 @@
+﻿# Logs
+*.log
+
+# Generated reports
+*.csv
+*.html
+
+# Temporary files
+*.tmp
+*.bak
+
+# Sensitive information
+.env
+*.secret
+secrets.json
+credentials.json
+
+# Test output
+TestResults/
